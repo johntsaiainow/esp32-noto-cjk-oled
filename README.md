@@ -1,4 +1,23 @@
-# ESP32-S3 SSD1306 Noto CJK OLED Display Firmware
+<p align="center"><img src="docs/branding/banner.svg" alt="ESP32 Noto CJK OLED — Every Character. Every Pixel." width="100%"></p>
+
+<p align="center"><strong>Every Character. Every Pixel.</strong></p>
+
+<p align="center">
+  <img alt="Target ESP32-S3" src="https://img.shields.io/badge/target-ESP32--S3-235b79">
+  <img alt="Display SSD1306 128x64" src="https://img.shields.io/badge/display-SSD1306_128x64-2c8f91">
+  <img alt="33,023 glyphs" src="https://img.shields.io/badge/glyphs-33%2C023-c5a06e">
+  <img alt="Storage LittleFS" src="https://img.shields.io/badge/storage-LittleFS-366879">
+</p>
+
+<p align="center">
+  <a href="#overview--architecture">Architecture</a> ·
+  <a href="#unicode-block-coverage">Unicode Coverage</a> ·
+  <a href="#hardware-wiring--pinout">Wiring</a> ·
+  <a href="#getting-started">Quick Start</a> ·
+  <a href="#performance--benchmarks">Benchmarks</a>
+</p>
+
+---
 
 [![PlatformIO](https://img.shields.io/badge/PlatformIO-Core%20%7C%20IDE-orange.svg)](https://platformio.org/)
 [![Platform](https://img.shields.io/badge/Platform-Espressif32-red.svg)](https://github.com/platformio/platform-espressif32)
@@ -177,13 +196,13 @@ The default configuration uses the hardware I2C peripheral on the **ESP32-S3 Dev
 > [!NOTE]
 > - **I2C Clock Speed**: Configured to 400 kHz (`I2C_SPEED_HZ = 400000`) for high frame rates.
 > - **Address Auto-Detection**: Firmware checks address `0x3C` first, then falls back to `0x3D`.
-> - **Pin Remapping**: To change I2C pins, edit `I2C_SDA_PIN` and `I2C_SCL_PIN` in [src/main.cpp](file:///home/john/Documents/PlatformIO/Projects/NOTO%20CJK%20OLED%20Display/src/main.cpp).
+> - **Pin Remapping**: To change I2C pins, edit `I2C_SDA_PIN` and `I2C_SCL_PIN` in [src/main.cpp](src/main.cpp).
 
 ---
 
 ## Partition Table & Memory Layout
 
-Because the font binary requires **~1.05 MB**, the project uses the ESP32-S3 partition table `large_spiffs_8MB.csv` (defined in [platformio.ini](file:///home/john/Documents/PlatformIO/Projects/NOTO%20CJK%20OLED%20Display/platformio.ini)).
+Because the font binary requires **~1.05 MB**, the project uses the ESP32-S3 partition table `large_spiffs_8MB.csv` (defined in [platformio.ini](platformio.ini)).
 
 ```ini
 [env:esp32-s3-devkitc-1]
@@ -413,7 +432,7 @@ void loop() {
 
 ## Font Generation & Customization
 
-The repository includes a Python generator tool at [tools/generate_font.py](file:///home/john/Documents/PlatformIO/Projects/NOTO%20CJK%20OLED%20Display/tools/generate_font.py) that rasterizes TrueType / OpenType / TTC fonts into the compact `CJKF` binary format.
+The repository includes a Python generator tool at [tools/generate_font.py](tools/generate_font.py) that rasterizes TrueType / OpenType / TTC fonts into the compact `CJKF` binary format.
 
 ### Prerequisites for Font Generation
 
@@ -447,7 +466,7 @@ pio run -t uploadfs
 
 ### Adding Custom Unicode Blocks
 
-To add additional Unicode ranges (e.g. Cyrillic `0x0400 - 0x04FF`, Greek `0x0370 - 0x03FF`, or emojis), open [tools/generate_font.py](file:///home/john/Documents/PlatformIO/Projects/NOTO%20CJK%20OLED%20Display/tools/generate_font.py) and append your block to the `BLOCKS` list:
+To add additional Unicode ranges (e.g. Cyrillic `0x0400 - 0x04FF`, Greek `0x0370 - 0x03FF`, or emojis), open [tools/generate_font.py](tools/generate_font.py) and append your block to the `BLOCKS` list:
 
 ```python
 BLOCKS = [
@@ -491,7 +510,7 @@ Measured on an ESP32-S3 @ 240 MHz with LittleFS on Quad-SPI Flash:
 
 ### 3. Missing or Garbled Characters
 - If a square box is rendered instead of a character, the character's Unicode codepoint falls outside the 10 included blocks.
-- Check [Unicode Block Coverage](#unicode-block-coverage) or add the missing range to [tools/generate_font.py](file:///home/john/Documents/PlatformIO/Projects/NOTO%20CJK%20OLED%20Display/tools/generate_font.py).
+- Check [Unicode Block Coverage](#unicode-block-coverage) or add the missing range to [tools/generate_font.py](tools/generate_font.py).
 
 ### 4. Flashing Errors (`A fatal error occurred`)
 - Put ESP32-S3 in download mode manually: Hold down the **BOOT** button, press and release the **RESET (EN)** button, then release **BOOT**.
