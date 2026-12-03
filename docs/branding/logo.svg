@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="ESP32 Noto CJK OLED logo showing an embedded screen displaying a Han character">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081627"/><stop offset="1" stop-color="#174459"/></linearGradient><linearGradient id="gold"><stop stop-color="#f8e0ac"/><stop offset="1" stop-color="#bd9460"/></linearGradient></defs>
+<rect width="512" height="512" rx="107" fill="url(#bg)"/><rect x="17" y="17" width="478" height="478" rx="95" fill="none" stroke="#d6b17b" stroke-width="8"/>
+<rect x="86" y="123" width="340" height="258" rx="45" fill="#0c273b" stroke="url(#gold)" stroke-width="10"/>
+<rect x="119" y="153" width="274" height="194" rx="12" fill="#03151d" stroke="#71d8d3" stroke-width="7"/>
+<text x="256" y="292" text-anchor="middle" font-family="Noto Sans CJK TC,Noto Sans CJK SC,DejaVu Sans,sans-serif" font-weight="bold" font-size="118" fill="#b1f5eb">文</text>
+<g stroke="#73d3d2" stroke-width="9" stroke-linecap="round"><path d="M151 100V123 M220 100V123 M289 100V123 M359 100V123 M151 381V409 M220 381V409 M289 381V409 M359 381V409"/></g>
+<circle cx="391" cy="138" r="8" fill="#dfbd83"/>
+</svg>
