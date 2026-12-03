@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+<title id="title">ESP32 Noto CJK OLED — Every Character, Every Pixel</title>
+<desc id="desc">Midnight blue electronics banner with a cyan monochrome OLED module showing Chinese, Japanese, Korean and Latin sample text, gold circuit lines and data traces.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071727"/><stop offset=".55" stop-color="#102d41"/><stop offset="1" stop-color="#071626"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#f9e0b0"/><stop offset="1" stop-color="#c49c67"/></linearGradient>
+<linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6f3eb"/><stop offset="1" stop-color="#51bdcb"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#49aabf" stop-opacity=".31"/><stop offset="1" stop-color="#49aabf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="400" fill="url(#bg)"/><circle cx="231" cy="201" r="220" fill="url(#halo)"/>
+<g stroke="#7dbec8" stroke-width="1.4" fill="none" opacity=".19"><path d="M0 76H80L139 133H340 M0 328H90L145 278H343 M1280 79H1169L1120 127H1040 M1280 332H1170L1112 273H1040"/><circle cx="139" cy="133" r="5"/><circle cx="145" cy="278" r="5"/></g>
+<g transform="translate(75 70)">
+<rect x="12" y="6" width="330" height="263" rx="39" fill="#0b2539" stroke="url(#gold)" stroke-width="5"/>
+<rect x="43" y="35" width="268" height="202" rx="12" fill="#02151d" stroke="#58cad0" stroke-width="4"/>
+<g fill="#a7eee4" font-family="Noto Sans CJK SC,Noto Sans CJK TC,Noto Sans CJK JP,DejaVu Sans,sans-serif">
+<text x="64" y="100" font-weight="bold" font-size="42">你好 世界</text>
+<text x="64" y="148" font-size="31">こんにちは</text>
+<text x="64" y="189" font-size="29">안녕하세요</text>
+<text x="64" y="219" font-size="19" letter-spacing="2">A B C  1 2 3</text>
+</g>
+<g stroke="#66c9cf" stroke-width="4" stroke-linecap="round">
+<path d="M80 269V296 M130 269V296 M180 269V296 M230 269V296 M280 269V296"/>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#dfbd84" font-size="11"><text x="61" y="312">VCC</text><text x="112" y="312">GND</text><text x="162" y="312">SCL</text><text x="213" y="312">SDA</text></g>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="460" y="112" font-weight="bold" font-size="48" fill="#f6ddb1">ESP32 Noto CJK OLED</text>
+<text x="463" y="158" font-weight="bold" font-size="26" fill="#dfedf0">Every Character. Every Pixel.</text>
+<path d="M463 186H1161" stroke="#c8a269" stroke-width="2"/>
+<text x="463" y="230" font-size="20" fill="#87e4da">ESP32-S3 · SSD1306 · UTF-8 · LITTLEFS</text>
+<text x="463" y="270" font-size="18" fill="#bdd6dd">33,023 glyphs · CJK + Latin · 128 × 64 OLED</text>
+<text x="463" y="323" font-size="17" fill="#dbb77c">Unicode Rendering / 64-entry LRU / Direct Indexing</text>
+</g>
+</svg>
